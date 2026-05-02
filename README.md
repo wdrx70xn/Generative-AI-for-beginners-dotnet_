@@ -1,4 +1,4 @@
-# Generative AI for Beginners .NET - A Course
+# Generative AI for Beginners .NET - A Course (Triggering Validation)
 
 ## Practical lessons teaching you how to build Generative AI applications in .NET
 
